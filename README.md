@@ -49,5 +49,4 @@ These limitations may still result in delayed updates, scheduling conflicts, and
 
 ## Note
 
-> This system was developed for academic purposes and is intended to demonstrate a basic room reservation and approval workflow.# Room-Reservation-System
-A Room Reservation System For Universities 
+> This system was developed for academic purposes and is intended to demonstrate a basic room reservation and approval workflow.
